@@ -1,103 +1,178 @@
 import Image from "next/image";
+import LucasPic from "./images/Lucas.jpg";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
+    <main className="flex flex-col gap-8 p-6 max-w-5xl mx-auto">
+      {/* 1. Apresentação Pessoal */}
+      <section className="bg-white p-6 rounded-2xl border-1 text-center">
         <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
+          src={LucasPic}
+          alt="Minha Foto"
+          width={120}
+          height={120}
+          className="rounded-full mx-auto"
         />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.js
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
+        <h1 className="text-3xl font-bold mt-4">Lucas ALves da Silva</h1>
+        <p className="text-gray-600 mt-2">
+          21 anos | Aluno do senai| Residente de CataguasesMG
+        </p>
+        <p className="mt-4">
+          Olá sou Lucas, estudante do curso Rio Pomba Valley, estudo o
+          desenvolvimento de softwares em buscas de uma carreira no setor de TI.
+        </p>
+        <div className="mt-4 flex justify-center gap-4">
           <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
+            href="https://linkedin.com/in/lucas-alves-da-silva-6a544a382"
             target="_blank"
-            rel="noopener noreferrer"
+            className="text-blue-600 hover:underline"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
+            LinkedIn
           </a>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+      </section>
+
+      {/* 2. Linha do Tempo */}
+      <section className="bg-white p-6 rounded-2xl border-1">
+        <h2 className="text-2xl font-semibold mb-4">Linha do Tempo da Vida</h2>
+        <ul className="list-disc list-inside space-y-2">
+          <li>
+            <strong>2004</strong> – Nascimento
+          </li>
+          <li>
+            <strong>2007</strong> – Início escolar
+          </li>
+          <li>
+            <strong>2021</strong> – Primeiro emprego
+          </li>
+          <li>
+            <strong>2021</strong> – Ensino medio completo
+          </li>
+          <li>
+            <strong>2023</strong> – Capacitação como Tecnico de segurança do
+            trabalho
+          </li>
+        </ul>
+      </section>
+
+      {/* 3. Mapa de Interesses */}
+      <section className="bg-white p-6 rounded-2xl border-1">
+        <h2 className="text-2xl font-semibold mb-4">
+          Mapa de Interesses e Paixões
+        </h2>
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+          <div className="bg-gray-100 p-4 rounded-xl text-center">
+            Video games
+          </div>
+          <div className="bg-gray-100 p-4 rounded-xl text-center">
+            Tecnologia
+          </div>
+          <div className="bg-gray-100 p-4 rounded-xl text-center">Música</div>
+          <div className="bg-gray-100 p-4 rounded-xl text-center">Art</div>
+          <div className="bg-gray-100 p-4 rounded-xl text-center">Leitura</div>
+          <div className="bg-gray-100 p-4 rounded-xl text-center">História</div>
+        </div>
+      </section>
+
+      {/* 4. Forças */}
+      <section className="bg-white p-6 rounded-2xl border-1">
+        <h2 className="text-2xl font-semibold mb-4">
+          Forças e Qualidades Pessoais
+        </h2>
+        <ul className="list-disc list-inside space-y-1">
+          <li>Tolerância</li>
+          <li>Conhecimento</li>
+          <li>Respeito</li>
+          <li>Comprometimento</li>
+          <li>Criatividade</li>
+          <li>Empatia</li>
+        </ul>
+      </section>
+
+      {/* 5. Áreas de Melhoria */}
+      <section className="bg-white p-6 rounded-2xl border-1">
+        <h2 className="text-2xl font-semibold mb-4">
+          Áreas de Melhoria / Desafios
+        </h2>
+        <ul className="list-disc list-inside space-y-1">
+          <li>Liderança</li>
+          <li>Rotina consistente</li>
+          <li>Comunicação</li>
+        </ul>
+      </section>
+
+      {/* 6. Valores Pessoais */}
+      <section className="bg-white p-6 rounded-2xl border-1">
+        <h2 className="text-2xl font-semibold mb-4">Valores Pessoais</h2>
+        <div className="grid grid-cols-3 gap-4 text-center">
+          <div className="bg-gray-100 p-3 rounded-xl">Conhecimento</div>
+          <div className="bg-gray-100 p-3 rounded-xl">Futuro</div>
+          <div className="bg-gray-100 p-3 rounded-xl">Inovação</div>
+        </div>
+      </section>
+
+      {/* 7. Testes e Reflexões */}
+      <section className="bg-white p-6 rounded-2xl border-1">
+        <h2 className="text-2xl font-semibold mb-4">Testes e Reflexões</h2>
+        <p>
+          <strong>Ikigai:</strong> Meu proposito esta interligado a procura e
+          criação de novas experiências
+        </p>
+        <p>
+          <strong>DISC:</strong> Entendi meu perfil comportamental e como
+          interajo em equipe.
+        </p>
+      </section>
+
+      {/* 8. Sonhos e Objetivos */}
+      <section className="bg-white p-6 rounded-2xl border-1">
+        <h2 className="text-2xl font-semibold mb-4">
+          Sonhos e Objetivos Futuros
+        </h2>
+        <ol className="list-decimal list-inside space-y-1">
+          <li>Curto prazo: Concluir graduação do RPV</li>
+          <li>Médio prazo: Trabalhar na Energisa</li>
+          <li>Longo prazo: Contribuir minhas abilidades mundialmente</li>
+        </ol>
+      </section>
+
+      {/* 9. Frases e Inspirações */}
+      <section className="bg-white p-6 rounded-2xl border-1">
+        <h2 className="text-2xl font-semibold mb-4">Frases ou Inspirações</h2>
+        <blockquote className=" italic">
+          “Knowledge, like air, is vital to life. Like air, no one should be
+          denied it.” ― Alan Moore, V for Vendetta
+        </blockquote>
+        <blockquote className="italic mt-2">
+          “In a time of deceit telling the truth is a revolutionary act.” ―
+          George Orwell
+        </blockquote>
+      </section>
+
+      {/* 10. Espaço Multimídia */}
+      <section className="bg-white p-6 rounded-2xl border-1">
+        <h2 className="text-2xl font-semibold mb-4">Espaço Multimídia</h2>
+        <p>
+          <a
+            href="https://www.lesswrong.com/"
+            target="_blank"
+            className="text-blue-600 hover:underline"
+          >
+            LessWrong{" "}
+          </a>
+        </p>
+      </section>
+
+      <h2 className="text-2xl text-center font-semibold mb-4">
+        <Link href="/feedback" className="text-blue-600 hover:underline">
+          Feedback?
+        </Link>
+      </h2>
+
+      <footer className="text-center text-gray-500 text-sm py-6">
+        &copy; 2025 - Lucas Alves
       </footer>
-    </div>
+    </main>
   );
 }
